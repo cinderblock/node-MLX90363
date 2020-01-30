@@ -442,8 +442,9 @@ export type Packet = {
 };
 
 /**
- *
- * @param data
+ * Create a custom packet from raw data
+ * @param data Data to pack into a custom packet
+ * @param data.opcode Opcode to u
  */
 export function makePacket(data: Packet): Buffer {
   const ret = Buffer.alloc(8);
